@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .answer-content { 
+            max-height: 0; 
+            overflow: hidden; 
+            transition: max-height 0.4s ease-in-out; 
+        }
+        .answer-content.show { 
+            max-height: 1500px; 
+        }
+        /* Покращення зчитування на великих екранах */
+        body {
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+</head>
+<body class="bg-transparent p-2">
+    <!-- Контейнер на всю ширину -->
+    <div class="space-y-6 w-full">
+        
+        <!-- Question 1 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">1. Яку деформацію називають пружною? пластичною?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl border-t-2 border-blue-50 pt-6">
+                <p class="leading-relaxed">
+                    <span class="text-blue-700 font-bold">Пружна деформація</span> — це деформація, яка повністю зникає після припинення дії на тіло зовнішніх сил. <br>
+                    <span class="text-blue-700 font-bold">Пластична деформація</span> — це деформація, яка зберігається після припинення дії на тіло зовнішніх сил.
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">2. Дайте характеристики видів деформацій: розтягнення (стиснення), вигин, зсув, кручення.</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl space-y-4 border-t-2 border-blue-50 pt-6">
+                <p><strong>Розтягнення (стиснення):</strong> шари тіла зміщуються один відносно одного вздовж осі прикладання сили.</p>
+                <p><strong>Зсув:</strong> шари тіла зміщуються паралельно один одному під дією сил, прикладених до протилежних поверхонь тіла.</p>
+                <p><strong>Вигин:</strong> одні частини тіла зазнають розтягнення, інші — стиснення (зовнішні шари розтягуються, внутрішні стискаються, середина залишається нейтральною).</p>
+                <p><strong>Кручення:</strong> виникає під час повороту паралельних шарів тіла один відносно одного навколо спільної осі.</p>
+            </div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">3. Що таке механічна напруга? Якою є її одиниця в СІ?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl border-t-2 border-blue-50 pt-6">
+                <p class="leading-relaxed">
+                    <span class="text-blue-700 font-bold">Механічна напруга $\sigma$</span> — це фізична величина, яка характеризує деформоване тіло і дорівнює відношенню сили пружності до площі поперечного перерізу тіла: 
+                    <div class="my-4 text-2xl text-center">$$\sigma = \frac{F_{пр}}{S}$$</div> 
+                    Одиниця в СІ — <span class="font-bold underline decoration-blue-500">Паскаль (Па)</span>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">4. Подайте два формулювання закону Гука. За яких умов він виконується?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl space-y-4 border-t-2 border-blue-50 pt-6">
+                <p><strong>1. Через силу:</strong> Сила пружності прямо пропорційна видовженню тіла: <span class="bg-yellow-50 px-2">$F_{пр} = k|x|$</span>.</p>
+                <p><strong>2. Через напругу:</strong> У разі малих пружних деформацій механічна напруга $\sigma$ прямо пропорційна відносному видовженню $\epsilon$: <span class="bg-yellow-50 px-2">$\sigma = E\epsilon$</span>.</p>
+                <p class="pt-2 italic text-slate-500">Закон виконується тільки в межах пружності.</p>
+            </div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">5. Що характеризує модуль Юнга? Якою є його одиниця в СІ?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl border-t-2 border-blue-50 pt-6">
+                <p class="leading-relaxed">
+                    <span class="text-blue-700 font-bold">Модуль Юнга $E$</span> характеризує пружні властивості матеріалу. Він чисельно дорівнює механічній напрузі, яка виникла б у тілі в разі збільшення його довжини вдвічі. Одиниця в СІ — <strong>Паскаль (Па)</strong>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">6. У чому полягає явище плинності матеріалу?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl border-t-2 border-blue-50 pt-6">
+                <p><strong>Явище плинності</strong> — це процес, при якому після досягнення межі напруження ($\sigma_{пл}$) видовження матеріалу продовжує збільшуватися навіть без збільшення зовнішнього навантаження.</p>
+            </div>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="border-2 border-slate-200 rounded-2xl p-6 bg-white hover:border-blue-400 transition-all shadow-md">
+            <h3 class="font-bold text-slate-900 mb-4 text-xl md:text-2xl leading-tight">7. Що таке межа міцності? Чим пружні матеріали відрізняються від пластичних та крихких?</h3>
+            <button onclick="toggleAnswer(this)" class="bg-blue-600 text-white px-8 py-3 rounded-xl font-semibold text-lg hover:bg-blue-700 active:scale-95 transition-all shadow-sm">
+                Переглянути правильну відповідь
+            </button>
+            <div class="answer-content mt-6 text-slate-700 text-lg md:text-xl space-y-4 border-t-2 border-blue-50 pt-6">
+                <p><strong>Межа міцності $\sigma_{мц}$</strong> — найбільша напруга, яку витримує матеріал перед руйнуванням.</p>
+                <ul class="list-disc ml-6 space-y-2">
+                    <li><span class="font-bold">Пружні:</span> мають велику ділянку пружності (сталь).</li>
+                    <li><span class="font-bold">Пластичні:</span> мають велику ділянку плинності (мідь, золото).</li>
+                    <li><span class="font-bold">Крихкі:</span> руйнуються майже одразу після межі пружності (скло, чавун).</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- MathJax Configuration -->
+    <script>
+        window.MathJax = { 
+            tex: { 
+                inlineMath: [['$', '$']],
+                displayMath: [['$$', '$$']]
+            } 
+        };
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <script>
+        function toggleAnswer(button) {
+            const content = button.nextElementSibling;
+            const isShowing = content.classList.contains('show');
+            
+            button.innerText = isShowing ? 'Переглянути правильну відповідь' : 'Сховати відповідь';
+            content.classList.toggle('show');
+            
+            // Стилізація кнопки при натисканні
+            if (!isShowing) {
+                button.classList.replace('bg-blue-600', 'bg-slate-500');
+            } else {
+                button.classList.replace('bg-slate-500', 'bg-blue-600');
+            }
+        }
+    </script>
+</body>
+</html>
